@@ -1,4 +1,8 @@
 
-  <p>Email: otischilders2@gmail.com</p>
-  <p>Phone: (480) 543-7046</p>
+  # Git Started
+
+This repository was created for my Git Commit assignment.
+
+I am learning how to use GitHub and manage projects.
+  
 
